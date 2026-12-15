@@ -1,2 +1,3 @@
-FROM alpine:latest
-CMD ["echo", "Hello Docker"]
+FROM nginx:alpine
+COPY index.html /usr/share/nginx/html/index.html
+EXPOSE 80
